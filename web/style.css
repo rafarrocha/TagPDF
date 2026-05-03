@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f4f5f7;
+  color: #222;
+}
+header {
+  background: #1f2937;
+  color: #fff;
+  padding: 16px 24px;
+}
+header h1 { margin: 0 0 4px 0; font-size: 22px; }
+header p { margin: 0; opacity: 0.8; font-size: 14px; }
+
+main { padding: 16px 24px; max-width: 1400px; margin: 0 auto; }
+
+section { background: #fff; border-radius: 6px;
+  padding: 16px; margin-bottom: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+
+#config { display: flex; flex-wrap: wrap; gap: 12px; align-items: end; }
+#config label { display: flex; flex-direction: column; font-size: 12px;
+  color: #555; gap: 4px; }
+#config input[type="file"], #config input[type="number"],
+#config input[type="checkbox"] {
+  font-size: 14px; padding: 4px 6px;
+  border: 1px solid #ccc; border-radius: 4px;
+  background: #fff; color: #222;
+}
+#config input[type="checkbox"] { width: 18px; height: 18px; }
+
+button {
+  background: #2563eb; color: #fff; border: 0; border-radius: 4px;
+  padding: 8px 14px; font-size: 14px; cursor: pointer;
+}
+button:disabled { background: #9ca3af; cursor: not-allowed; }
+button:hover:not(:disabled) { background: #1d4ed8; }
+
+#status #msg { font-family: ui-monospace, monospace; font-size: 13px;
+  white-space: pre-wrap; max-height: 200px; overflow-y: auto;
+  background: #111; color: #d1d5db; padding: 8px;
+  border-radius: 4px; }
+#status progress { width: 100%; margin-top: 8px; height: 6px; }
+
+#counts { font-size: 14px; margin-bottom: 12px; }
+#counts .badge {
+  display: inline-block; padding: 2px 8px; border-radius: 999px;
+  background: #e5e7eb; color: #111; margin-right: 6px;
+  font-family: ui-monospace, monospace;
+}
+#downloads { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+
+#zoom-bar {
+  display: flex; gap: 6px; align-items: center;
+  padding: 6px 0; font-size: 13px;
+}
+.zoom-btn {
+  background: #e5e7eb; color: #111;
+  padding: 4px 10px; min-width: 36px;
+  font-size: 14px; font-family: ui-monospace, monospace;
+}
+.zoom-btn:hover { background: #d1d5db; }
+#zoom-label { font-family: ui-monospace, monospace; min-width: 4em; }
+.zoom-hint { color: #6b7280; margin-left: auto; font-size: 12px; }
+
+#canvas-wrap {
+  border: 1px solid #d1d5db; overflow: auto;
+  max-height: 70vh; background: #f9fafb;
+  cursor: grab;
+}
+#canvas-wrap.panning { cursor: grabbing; }
+#result-canvas { display: block; image-rendering: pixelated; }
+
+#config select {
+  font-size: 14px; padding: 4px 6px;
+  border: 1px solid #ccc; border-radius: 4px;
+  background: #fff; color: #222;
+}
+
+#legend img { max-width: 100%; display: block;
+  border: 1px solid #e5e7eb; border-radius: 4px; }

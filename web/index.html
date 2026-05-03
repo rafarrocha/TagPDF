@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>TagPDF — Detecção em P&ID</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>TagPDF — Detecção em P&amp;ID</h1>
+    <p>Por Rafael Rocha · YOLOv8 + ONNX Runtime Web. 100% no navegador, nada vai para servidor.</p>
+  </header>
+
+  <main>
+    <section id="config">
+      <label>PDF de entrada
+        <input type="file" id="pdf-input" accept="application/pdf">
+      </label>
+      <label>Página
+        <input type="number" id="page-num" min="1" value="1" style="width:5em">
+      </label>
+      <label>DPI
+        <input type="number" id="dpi" min="100" max="600" step="50" value="300" style="width:5em">
+      </label>
+      <label>Confiança mínima
+        <input type="number" id="conf" min="0" max="1" step="0.05" value="0.85" style="width:5em">
+      </label>
+      <label title="Descarta caixas com área menor que esta fração da média">
+        Tamanho mínimo (% da média)
+        <input type="number" id="min-size-ratio" min="0" max="2" step="0.05" value="0.7" style="width:5em">
+      </label>
+      <label>OCR de tags
+        <input type="checkbox" id="ocr-on" checked>
+      </label>
+      <label>Inferência
+        <select id="device">
+          <option value="webgpu" selected>GPU (WebGPU)</option>
+          <option value="wasm">CPU (WASM)</option>
+        </select>
+      </label>
+      <button id="run-btn" disabled>Detectar</button>
+    </section>
+
+    <section id="status">
+      <div id="msg">Carregando modelo…</div>
+      <progress id="bar" value="0" max="100"></progress>
+    </section>
+
+    <section id="results" hidden>
+      <div id="counts"></div>
+      <div id="downloads">
+        <button id="dl-png">Baixar PNG anotado</button>
+        <button id="dl-json">Baixar JSON</button>
+        <button id="dl-csv">Baixar CSV</button>
+      </div>
+      <div id="zoom-bar">
+        <button class="zoom-btn" id="zoom-out" title="-">−</button>
+        <button class="zoom-btn" id="zoom-in" title="+">+</button>
+        <button class="zoom-btn" id="zoom-fit" title="Ajustar à tela">Fit</button>
+        <button class="zoom-btn" id="zoom-100" title="100%">1:1</button>
+        <span id="zoom-label">100%</span>
+        <span class="zoom-hint">scroll = zoom · arrastar = pan · +/−/0/F</span>
+      </div>
+      <div id="canvas-wrap">
+        <canvas id="result-canvas"></canvas>
+      </div>
+    </section>
+
+    <section id="legend">
+      <h3>Templates do modelo</h3>
+      <img id="legend-img" alt="Legenda dos templates">
+    </section>
+  </main>
+
+  <!-- pdf.js (UMD legacy build, expoe pdfjsLib global) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <!-- onnxruntime-web (bundle webgpu + wasm fallback) -->
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.0/dist/ort.webgpu.min.js"></script>
+  <!-- OpenCV.js (CLAHE + Otsu) -->
+  <script async src="https://docs.opencv.org/4.10.0/opencv.js"
+          onload="window.cvLoaded = true"></script>
+  <!-- Tesseract.js (OCR) -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>

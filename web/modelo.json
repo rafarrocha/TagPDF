@@ -1,0 +1,156 @@
+{
+  "version": 2,
+  "type": "yolov8",
+  "trained_at": "2026-05-03T12:10:20",
+  "weights_seed": "yolov8n.pt",
+  "classes": [
+    "instrumentoCtrl"
+  ],
+  "img_size": 640,
+  "dpi": 300,
+  "tile_overlap": 0.3,
+  "default_conf": 0.85,
+  "default_min_size_ratio": 0.7,
+  "calibration": {
+    "instrumentoCtrl/Captura de tela 2026-05-02 230133": {
+      "best_scale": 0.3,
+      "peak": 0.534089982509613
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230140": {
+      "best_scale": 0.3,
+      "peak": 0.4502389430999756
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230154": {
+      "best_scale": 0.3,
+      "peak": 0.44229114055633545
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230224": {
+      "best_scale": 0.3,
+      "peak": 0.5540701746940613
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230243": {
+      "best_scale": 0.5,
+      "peak": 0.5043199062347412
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230739": {
+      "best_scale": 0.5,
+      "peak": 0.7719563841819763
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230749": {
+      "best_scale": 0.5,
+      "peak": 0.8281387686729431
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230819": {
+      "best_scale": 0.4,
+      "peak": 0.4602641463279724
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230828": {
+      "best_scale": 0.4,
+      "peak": 0.5019770264625549
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230844": {
+      "best_scale": 0.4,
+      "peak": 0.5436482429504395
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230851": {
+      "best_scale": 0.4,
+      "peak": 0.4893428385257721
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230903": {
+      "best_scale": 0.4,
+      "peak": 0.530896782875061
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230909": {
+      "best_scale": 0.4,
+      "peak": 0.5119458436965942
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230928": {
+      "best_scale": 0.4,
+      "peak": 0.5462308526039124
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230942": {
+      "best_scale": 0.4,
+      "peak": 0.4845126271247864
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230950": {
+      "best_scale": 0.3,
+      "peak": 0.4635179340839386
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 230959": {
+      "best_scale": 0.3,
+      "peak": 0.495774507522583
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 231011": {
+      "best_scale": 0.4,
+      "peak": 0.5480071306228638
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-02 231115": {
+      "best_scale": 0.5,
+      "peak": 0.71941739320755
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-03 002357": {
+      "best_scale": 1.0,
+      "peak": 0.67069011926651
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-03 002414": {
+      "best_scale": 1.0,
+      "peak": 0.7373530864715576
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-03 002426": {
+      "best_scale": 1.0,
+      "peak": 0.6593559980392456
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-03 002437": {
+      "best_scale": 1.0,
+      "peak": 0.8021191358566284
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-03 002447": {
+      "best_scale": 1.0,
+      "peak": 0.8795655369758606
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-03 002454": {
+      "best_scale": 1.0,
+      "peak": 0.7157385349273682
+    },
+    "instrumentoCtrl/Captura de tela 2026-05-03 002505": {
+      "best_scale": 1.0,
+      "peak": 0.65798020362854
+    },
+    "instrumentoCtrl/generic": {
+      "best_scale": 0.85,
+      "peak": 0.5699746608734131
+    },
+    "instrumentoCtrl/generic1": {
+      "best_scale": 0.3,
+      "peak": 0.5044112205505371
+    },
+    "instrumentoCtrl/generic10": {
+      "best_scale": 1.3,
+      "peak": 0.5803103446960449
+    },
+    "instrumentoCtrl/generic11": {
+      "best_scale": 0.3,
+      "peak": 0.691656768321991
+    },
+    "instrumentoCtrl/generic12": {
+      "best_scale": 0.4,
+      "peak": 0.6447703838348389
+    },
+    "instrumentoCtrl/generic13": {
+      "best_scale": null,
+      "peak": 0.3948138952255249
+    },
+    "instrumentoCtrl/generic14": {
+      "best_scale": 0.4,
+      "peak": 0.4172806143760681
+    },
+    "instrumentoCtrl/generic2": {
+      "best_scale": 0.3,
+      "peak": 0.555284857749939
+    },
+    "instrumentoCtrl/generic3": {
+      "best_scale": 0.7,
+      "peak": 0.6028571128845215
+    }
+  }
+}
